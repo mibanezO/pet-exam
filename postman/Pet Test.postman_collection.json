@@ -1,0 +1,66 @@
+{
+  "info": {
+    "_postman_id": "3e0ecb3f-cc24-4ef6-832f-cd8dd44c8a23",
+    "name": "Pet Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "2688415"
+  },
+  "item": [
+    {
+      "name": "Get Pet",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pet/:petId",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pet",
+            ":petId"
+          ],
+          "variable": [
+            {
+              "key": "petId",
+              "value": "10000023"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post Pet",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": 10000023,\n    \"name\": \"testPet123\",\n    \"status\": \"available\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pet",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pet"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
